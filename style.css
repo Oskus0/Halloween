@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #2d2d2d;
+}
+
+.przycisk {
+    padding: 15px 30px;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#cukierkiBtn {
+    background-color: #ff6b00;
+    color: white;
+}
+
+#psikusBtn {
+    background-color: #8b0000;
+    color: white;
+}
+
+.przycisk:hover {
+    transform: scale(1.1);
+}
+
+#obrazekSection {
+    text-align: center;
+    padding: 20px;
+}
+
+#wyświetlanyObraz {
+    max-width: 500px;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+    border: 3px solid #444;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+main {
+    display: flex;
+    min-height: 60vh;
+}
+
+.lewa-strona {
+    flex: 1;
+    padding: 40px;
+    background-color: #ff6b00;
+    text-align: center;
+}
+
+.prawa-strona {
+    flex: 1;
+    padding: 40px;
+    background-color: lightblue;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.prawa-strona h1 {
+    color: #2c3e50;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.5);
+}
+
+.prawa-strona p {
+    color: #2c3e50;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 400px;
+    margin: 0 auto;
+}

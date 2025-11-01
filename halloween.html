@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halloween</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <button id="cukierkiBtn" class="przycisk">CUKIEREK</button>
+        <button id="psikusBtn" class="przycisk">PSIKUS</button>
+    </header>
+
+    <section id="obrazekSection">
+        <img id="wyświetlanyObraz" src="" alt="Wybierz przycisk aby zobaczyć obraz">
+    </section>
+
+    <main>
+        <section class="lewa-strona">
+            <h1>HALLOWEEN</h1>
+            <p>Halloween to święto obchodzone 31 października, wywodzące się z tradycji celtyckich. W tym dniu dzieci przebierają się za straszne postacie i chodzą od domu do domu z okrzykiem "cukierek albo psikus!", prosząc o słodycze.</p>
+        </section>
+
+        <section class="prawa-strona">
+            <h1>WSZYSTKICH ŚWIĘTYCH</h1>
+            <p>Wszystkich Świętych to chrześcijańskie święto obchodzone 1 listopada ku czci wszystkich znanych i nieznanych świętych. W Polsce jest to dzień zadumy, odwiedzania grobów bliskich i zapalania zniczy.</p>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('cukierkiBtn').addEventListener('click', function() {
+            document.getElementById('wyświetlanyObraz').src = 'cukierki.png';
+            document.getElementById('wyświetlanyObraz').alt = 'Cukierki halloweenowe';
+        });
+
+        document.getElementById('psikusBtn').addEventListener('click', function() {
+            document.getElementById('wyświetlanyObraz').src = 'job.png';
+            document.getElementById('wyświetlanyObraz').alt = 'Psikus halloweenowy';
+        });
+    </script>
+</body>
+</html>
